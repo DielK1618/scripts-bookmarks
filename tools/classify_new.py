@@ -8,7 +8,7 @@
   python -I -X utf8 tools/classify_new.py --base <출력 파일> --source <소스 파일> --limit 30   # 비교 대상 지정(시험용)
 
 외부로 보내는 것: 북마크 제목과 도메인만(경로·매개변수 제외). 변경 금지 폴더(SOS·REPOSITORY·ZION)는 후보에서 뺀다.
-공용 분류기: DEVELOPMENT/workspace/agent-control/tools/jev/jev_judge.py
+공용 분류기: ~/SHARING/AI_Contexts/Harnesses/Agent_Control/tools/jev/jev_judge.py (2026-12-21 재구성, 별칭 경로)
 """
 import argparse, glob, html, json, os, re, sys
 from datetime import date
@@ -17,7 +17,7 @@ from urllib.parse import urlparse
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 FAV = os.path.join(ROOT, "Favorites")
-sys.path.insert(0, os.path.normpath(os.path.join(ROOT, "..", "..", "workspace", "agent-control", "tools", "jev")))
+sys.path.insert(0, os.path.join(os.path.expanduser("~"), "SHARING", "AI_Contexts", "Harnesses", "Agent_Control", "tools", "jev"))
 from jev_judge import classify  # noqa: E402
 
 PROTECTED = {"SOS", "REPOSITORY", "ZION", "AI_FAVORITE"}  # 변경 금지 + 사용자가 손으로 고르는 즐겨찾기
