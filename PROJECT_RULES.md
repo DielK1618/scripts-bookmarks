@@ -82,7 +82,7 @@ assert content.count('<DL><p>') == content.count('</DL><p>')
 
 ## 새 북마크 폴더 제안 (2026-11-20)
 - `python -I -X utf8 tools/classify_new.py` → 최신 소스에 있고 최신 Gen_ 출력에 없는 북마크를 찾아 `Favorites/Review/분류제안_<YY.M.D>.md`에 폴더를 제안한다(JEV 1차, 확신도 0.9 미만은 Claude). 북마크 파일은 고치지 않는다. 사용자 확인 후 아래 작업 방식으로 Gen_ 출력에 반영.
-- 외부로는 제목·도메인만 보내고 개인 배포 주소는 가린다. 키 설정: `DEVELOPMENT/workspace/agent-control/tools/jev/README.md`.
+- 외부로는 제목·도메인만 보내고 개인 배포 주소는 가린다. 키 설정: `~/SHARING/AI_Contexts/Harnesses/Agent_Control/tools/jev/README.md`.
 
 ## URL 입력 시 자동 동작
 - URL만 입력되면 → 북마크 추가 요청으로 간주
